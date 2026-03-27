@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KD4WLE</title>
+  <meta name="description" content="KD4WLE — development repo for kd4wle.net">
+  <title>KD4WLE — repo</title>
   <style>
     :root {
       color-scheme: light dark;
       font-family: system-ui, sans-serif;
-      line-height: 1.5;
+      line-height: 1.6;
     }
     body {
       margin: 0;
@@ -19,18 +20,28 @@
       background: Canvas;
       color: CanvasText;
     }
-    main {
-      text-align: center;
-      max-width: 36rem;
-    }
-    h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); margin: 0 0 0.5rem; }
-    p { margin: 0; opacity: 0.85; }
+    main { max-width: 40rem; }
+    h1 { font-size: 1.5rem; margin: 0 0 0.75rem; }
+    p { margin: 0 0 1rem; opacity: 0.9; }
+    a { color: CanvasText; }
+    ul { margin: 0; padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    code { font-size: 0.9em; }
   </style>
 </head>
 <body>
   <main>
-    <h1>KD4WLE</h1>
-    <p>Site placeholder — replace with your content.</p>
+    <h1>KD4WLE Website (repository)</h1>
+    <p>
+      The public site is WordPress at
+      <a href="https://kd4wle.net/">kd4wle.net</a>
+      (theme: Nirvata + the <code>kd4wle-flmesh</code> child theme from this repo).
+    </p>
+    <p>See <code>README.md</code> for production stack and how to deploy the child theme.</p>
+    <ul>
+      <li><strong>Child theme:</strong> <code>kd4wle-flmesh/</code></li>
+      <li><strong>Docs:</strong> <code>README.md</code></li>
+    </ul>
   </main>
 </body>
 </html>
